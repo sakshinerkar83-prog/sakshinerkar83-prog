@@ -1,17 +1,23 @@
 <!-- ========================= HERO ========================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070a,50:0b1620,100:0e3a47&height=260&section=header&text=Sakshi%20Nerkar&fontSize=64&fontColor=e6edf3&fontAlignY=38&animation=fadeIn&desc=Build%20things%20that%20sense%2C%20think%20%26%20communicate&descSize=20&descColor=22d3ee&descAlignY=60" width="100%" alt="Sakshi Nerkar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070a,50:0b1620,100:0e3a47&height=260&section=header&text=Sakshi%20Nerkar&fontSize=64&fontColor=e6edf3&fontAlignY=38&animation=fadeIn&desc=Embedded%20Developer%20%7C%20IoT%20%7C%20Networking%20%26%20Telecom%20%7C%20B.E.%20EXTC%202027&descSize=18&descColor=22d3ee&descAlignY=60" width="100%" alt="Sakshi Nerkar" />
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=22D3EE&background=00000000&center=true&vCenter=true&width=700&lines=Embedded+Developer+%7C+IoT+%7C+Networking+%26+Telecom;FPGA+%C2%B7+STM32+%C2%B7+Arduino+%C2%B7+PCB+Design;B.E.+EXTC+%C2%B7+Mumbai+University+%C2%B7+2027;Open+to+internships+and+entry-level+roles" alt="Typing intro" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=22D3EE&background=00000000&center=true&vCenter=true&width=700&lines=Embedded+Developer+%7C+IoT;Networking+%26+Telecom;FPGA+%C2%B7+STM32+%C2%B7+Arduino+%C2%B7+PCB+Design;B.E.+EXTC+%C2%B7+Mumbai+University+%C2%B7+2027" alt="Typing intro" /></a>
 
 <br><br>
 
-<a href="#about"><img src="https://img.shields.io/badge/ABOUT-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117&logoColor=22d3ee" alt="About" /></a>
-<a href="#the-reel"><img src="https://img.shields.io/badge/REEL-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Reel" /></a>
-<a href="#tech-rolls"><img src="https://img.shields.io/badge/STACK-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Stack" /></a>
-<a href="#the-archive"><img src="https://img.shields.io/badge/ARCHIVE-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Archive" /></a>
-<a href="#say-hello"><img src="https://img.shields.io/badge/CONTACT-22d3ee?style=for-the-badge&labelColor=22d3ee&color=22d3ee&logoColor=000000" alt="Contact" /></a>
+<a href="#professional-summary"><img src="https://img.shields.io/badge/SUMMARY-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Summary" /></a>
+<a href="#education"><img src="https://img.shields.io/badge/EDUCATION-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Education" /></a>
+<a href="#technical-skills"><img src="https://img.shields.io/badge/SKILLS-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Skills" /></a>
+<a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Projects" /></a>
+<a href="#internships"><img src="https://img.shields.io/badge/INTERNSHIPS-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Internships" /></a>
+<a href="#certifications"><img src="https://img.shields.io/badge/CERTIFICATIONS-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Certifications" /></a>
+
+<br><br>
+
+<a href="mailto:sakshinerkar83@gmail.com"><img src="https://img.shields.io/badge/EMAIL-sakshinerkar83@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=22d3ee&labelColor=0d1117" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sakshi-nerkar-273827373"><img src="https://img.shields.io/badge/LINKEDIN-sakshi--nerkar-0d1117?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=0d1117" alt="LinkedIn" /></a>
 
 <br><br>
 
@@ -21,73 +27,34 @@
 
 <br>
 
-<!-- ========================= ABOUT ========================= -->
-## About
+<!-- ========================= PROFESSIONAL SUMMARY ========================= -->
+## PROFESSIONAL SUMMARY
 
-Thane, mostly. Its *signals*, its *firmware*, and whatever the *circuit* is doing.
-
-I'm a final-year Electronics & Telecommunication student who builds across **FPGA / Verilog, STM32 and Arduino firmware, and PCB design**, and has taken **four hardware projects from design and simulation to a tested prototype**. Telecom training at **BSNL** and a **data analytics** toolkit (Python, SQL, Power BI) round it out.
+Electronics and Telecommunication (EXTC) engineering student (B.E., 2027) seeking **entry-level FPGA and embedded systems roles**. Hands-on with **Verilog HDL, STM32, Embedded C, Arduino and PCB design**, with **four hardware projects taken from design and simulation to a tested prototype**. Strong digital electronics and CMOS fundamentals, complemented by **telecom training at BSNL**, Python, and data analytics and AI/ML internships. A fast learner ready to contribute to semiconductor, digital design and IoT teams from day one.
 
 ```text
-BASED IN      Thane, Maharashtra, India
-STUDYING      B.E. Electronics & Telecommunication · Mumbai University · 2027
-CGPA          8.16
-ALSO          Honours in Data Science
-LOOKING FOR   Embedded · FPGA / Digital Design · IoT · Networking & Telecom
+LOCATION      Ulhasnagar, Thane, Maharashtra
+OPEN TO       Embedded · FPGA / Digital Design · IoT · Networking & Telecom
 ```
 
 <br>
 
-<!-- ========================= PROJECTS ========================= -->
-## The *reel*
+<!-- ========================= EDUCATION ========================= -->
+## EDUCATION
 
-Four builds, from RTL to copper.
+```text
+Bachelors in Electronics and Telecommunication Engineering
+Mumbai University (2023–2027)  ·  CGPA: 8.16
+Honours in Data Science
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>01 &nbsp;FPGA Digital Door Lock</h4>
-      <p>RTL-designed lock, synthesized and implemented on an FPGA.</p>
-      <img src="https://img.shields.io/badge/Verilog-161b22?style=flat-square&labelColor=161b22" />
-      <img src="https://img.shields.io/badge/Vivado-161b22?style=flat-square&labelColor=161b22" />
-      <img src="https://img.shields.io/badge/RTL-161b22?style=flat-square&labelColor=161b22" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>02 &nbsp;STM32 Weather Station</h4>
-      <p>Firmware that monitors real-time temperature and humidity.</p>
-      <img src="https://img.shields.io/badge/Embedded_C-161b22?style=flat-square&labelColor=161b22" />
-      <img src="https://img.shields.io/badge/STM32-161b22?style=flat-square&labelColor=161b22" />
-      <img src="https://img.shields.io/badge/Sensors-161b22?style=flat-square&labelColor=161b22" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>03 &nbsp;Arduino Plant Monitor</h4>
-      <p>Automated plant-care system driven by environmental sensors.</p>
-      <img src="https://img.shields.io/badge/Arduino-161b22?style=flat-square&labelColor=161b22" />
-      <img src="https://img.shields.io/badge/IoT-161b22?style=flat-square&labelColor=161b22" />
-      <img src="https://img.shields.io/badge/Sensors-161b22?style=flat-square&labelColor=161b22" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>04 &nbsp;AC-to-DC Converter PCB</h4>
-      <p>Designed and tested board, with circuit analysis and component selection.</p>
-      <img src="https://img.shields.io/badge/PCB_Design-161b22?style=flat-square&labelColor=161b22" />
-      <img src="https://img.shields.io/badge/Power_Electronics-161b22?style=flat-square&labelColor=161b22" />
-    </td>
-  </tr>
-</table>
-
-<!--
-  TIP: once your repos are public, link each card, e.g.
-  <h4>01 &nbsp;<a href="https://github.com/sakshinerkar83-prog/YOUR-REPO">FPGA Digital Door Lock</a></h4>
--->
+Higher Secondary Certificate    68%
+Secondary School Certificate    83%
+```
 
 <br>
 
-<!-- ========================= STACK ========================= -->
-## Tech *rolls*
-
-Pick a roll.
+<!-- ========================= TECHNICAL SKILLS ========================= -->
+## TECHNICAL SKILLS
 
 <div align="center">
 
@@ -97,58 +64,83 @@ Pick a roll.
 
 <br>
 
-| Roll | Frames |
+| Category | Skills |
 |:---|:---|
-| **Embedded & IoT** | `Embedded C` · `STM32` · `Arduino` · `Firmware` · `Sensor interfacing` · `IoT` |
-| **FPGA & Digital** | `Verilog HDL` · `Xilinx Vivado` · `RTL design` · `VLSI` · `CMOS fundamentals` |
-| **Hardware & PCB** | `PCB design` · `Circuit analysis` · `Power electronics` · `LTspice` · `Analog & digital electronics` |
-| **Telecom & Networking** | `Optical fiber` · `Fiber splicing` · `FTTH` · `Broadband` · `GSM / LTE / 5G` · `RJ-45` · `Cisco Packet Tracer` |
-| **Data** | `Python` · `SQL` · `Power BI` · `Data analytics` · `MATLAB` · `Scilab` |
+| **FPGA** | `VLSI design` · `CMOS fundamentals` · `Semiconductor fundamentals` |
+| **Embedded Systems & IoT** | `Embedded C` · `STM32 microcontroller` · `Arduino` · `Firmware development` · `Sensor interfacing` · `IoT` |
+| **Telecom & Networking** | `Optical fiber communication` · `Fiber splicing` · `FTTH` · `Broadband` · `GSM/LTE/5G fundamentals` · `RJ-45 cabling` |
+| **Hardware & PCB** | `PCB design` · `Circuit design and analysis` · `Power electronics` · `Analog and digital electronics` |
+| **Programming & Data** | `Python` · `Embedded C` · `Data analytics` · `SQL` · `Verilog` |
+| **Tools** | `Arduino IDE` · `VS Code` · `PCB design software` · `LTspice` · `Matlab` · `Scilab` · `Cisco Packet Tracer` |
 
 <br>
 
-<!-- ========================= EXPERIENCE ========================= -->
-## The *archive*
+<!-- ========================= PROJECTS ========================= -->
+## PROJECTS
 
-<details open>
-<summary><b>Internships</b></summary>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>FPGA-Based Digital Door Lock System</h4>
+      <p>Synthesized and implemented the design on FPGA using Vivado.</p>
+      <img src="https://img.shields.io/badge/Verilog_HDL-161b22?style=flat-square&labelColor=161b22" />
+      <img src="https://img.shields.io/badge/RTL_Design-161b22?style=flat-square&labelColor=161b22" />
+      <img src="https://img.shields.io/badge/Xilinx_Vivado-161b22?style=flat-square&labelColor=161b22" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>Weather Station Using STM32</h4>
+      <p>Developed firmware to monitor real-time temperature and humidity.</p>
+      <img src="https://img.shields.io/badge/Embedded_C-161b22?style=flat-square&labelColor=161b22" />
+      <img src="https://img.shields.io/badge/STM32-161b22?style=flat-square&labelColor=161b22" />
+      <img src="https://img.shields.io/badge/Sensors-161b22?style=flat-square&labelColor=161b22" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Plant Monitoring System Using Arduino</h4>
+      <p>Developed an automated plant monitoring system using Arduino and environmental sensors.</p>
+      <img src="https://img.shields.io/badge/Arduino-161b22?style=flat-square&labelColor=161b22" />
+      <img src="https://img.shields.io/badge/IoT-161b22?style=flat-square&labelColor=161b22" />
+      <img src="https://img.shields.io/badge/Sensors-161b22?style=flat-square&labelColor=161b22" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>AC to DC Converter PCB Design</h4>
+      <p>Designed and tested an AC-DC converter PCB, with circuit analysis and component selection.</p>
+      <img src="https://img.shields.io/badge/PCB_Design-161b22?style=flat-square&labelColor=161b22" />
+      <img src="https://img.shields.io/badge/Power_Electronics-161b22?style=flat-square&labelColor=161b22" />
+    </td>
+  </tr>
+</table>
+
+<!--
+  TIP: once your repos are public, link each project title, e.g.
+  <h4><a href="https://github.com/sakshinerkar83-prog/YOUR-REPO">FPGA-Based Digital Door Lock System</a></h4>
+-->
+
 <br>
 
-| | Role | What I did |
+<!-- ========================= INTERNSHIPS ========================= -->
+## INTERNSHIPS
+
+| Company | Role | Highlights |
 |:---|:---|:---|
-| **BSNL**, Powai | Industrial Trainee Intern | Telecom networks, optical fiber, broadband and mobile networks; hands-on fiber fusion splicing and RJ-45 crimping |
-| **Imarticus Learning** | Data Science & Analytics Intern | Python, SQL, Power BI, data visualization and manipulation |
-| **Deloitte** (Remote) | Data Analytics Virtual Intern | Business data analysis in a simulated consulting environment |
+| **Bharat Sanchar Nigam Limited (BSNL)**, Powai, Mumbai | Industrial Trainee Intern | Practical exposure to telecom networks, optical fiber communication, broadband and mobile networks; hands-on fiber fusion splicing and RJ-45 cable crimping |
+| **Imarticus Learning** | Data Science & Analytics Intern | Hands-on knowledge of Python, SQL, Power BI and data analytics; explored data visualization, data manipulation and fundamental data science techniques |
+| **Deloitte** (Remote) | Data Analytics Virtual Intern | Business data analysis tasks in a simulated consulting environment |
 
-</details>
-
-<details>
-<summary><b>Certifications</b></summary>
 <br>
+
+<!-- ========================= CERTIFICATIONS ========================= -->
+## CERTIFICATIONS
 
 - Imarticus Learning: Data Science and Analytics
 - Cisco Networking Academy: Networking Basics
 - Deloitte: Data Analytics
 - AICTE Eduskills: Google AI/ML and Android Development
 
-</details>
-
 <br>
 
-<!-- ========================= SO FAR ========================= -->
-## So *far*
-
-```text
-  04              03               04                8.16
-  HARDWARE        INTERNSHIPS      CERTIFICATIONS    CGPA
-  PROJECTS
-```
-
-<br>
-
-<!-- ========================= GITHUB ========================= -->
-## On *GitHub*
-
+<!-- ========================= STATS + CONNECT (no extra headings) ========================= -->
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=sakshinerkar83-prog&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9&count_private=true" alt="GitHub stats" />
@@ -158,21 +150,9 @@ Pick a roll.
 
 <img src="https://streak-stats.demolab.com?user=sakshinerkar83-prog&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
 
-</div>
+<br><br>
 
-<br>
-
-<!-- ========================= CONTACT ========================= -->
-## Say *hello*
-
-Open to **internships and entry-level roles** in embedded systems, FPGA / digital design, IoT, and networking & telecom. If you're building something in these areas, I'd love to talk.
-
-<div align="center">
-
-<a href="mailto:sakshinerkar83@gmail.com"><img src="https://img.shields.io/badge/EMAIL-sakshinerkar83@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=22d3ee&labelColor=0d1117" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/sakshi-nerkar-273827373"><img src="https://img.shields.io/badge/LINKEDIN-sakshi--nerkar-0d1117?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=0d1117" alt="LinkedIn" /></a>
-
-<sub>All projects by Sakshi Nerkar</sub>
+<b>Open to internships and entry-level roles. If you're building something in embedded, FPGA, IoT or telecom, let's connect!</b>
 
 </div>
 
